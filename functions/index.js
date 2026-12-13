@@ -391,6 +391,7 @@ export async function onRequest(context) {
     body { background-color: transparent !important; }
     #fixed-background { transition: background-color 0.3s ease, filter 0.3s ease; }
     @supports (-webkit-touch-callout: none) { #fixed-background { height: -webkit-fill-available; } }
+    footer{display:none;}
   </style>`;
 
   // CSS 变量
